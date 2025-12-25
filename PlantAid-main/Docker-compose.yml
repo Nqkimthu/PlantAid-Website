@@ -1,0 +1,20 @@
+# docker-compose.yml (in root plantaid/ folder)
+
+services:
+  # Backend API
+  server:
+    build: ./server
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./server/.env
+    restart: always
+
+  # Frontend
+  client:
+    build: ./client
+    ports:
+      - "3001:80"
+    depends_on:
+      - server
+    restart: always
