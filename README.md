@@ -35,7 +35,7 @@ PlantAid uses AI to identify plant diseases from leaf images and provides treatm
 
 | Dashboard | Detection Results |
 |-----------|-------------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Detection](screenshots/detection.png) |
+| ![Dashboard](PlantAid-main/screenshots/dashboard.png) | ![Detection](PlantAid-main/screenshots/detection.png) |
 
 ## 🛠️ Tech Stack
 
